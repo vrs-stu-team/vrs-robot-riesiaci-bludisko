@@ -196,7 +196,26 @@ int main(void)
 
 
     /* USER CODE BEGIN 3 */
+	  uint32_t duration_us = read_front_sensor();
 
+	  if (duration_us == 0U)
+	  {
+	      serial_print("No echo / timeout\r\n");
+	  }
+	  else
+	  {
+	      uint32_t distance_mm = (duration_us * 343U + 1000U) / 2000U;
+	      char message[64];
+
+	      snprintf(message, sizeof(message),
+	               "%lu.%lu cm\r\n",
+	               (unsigned long)(distance_mm / 10U),
+	               (unsigned long)(distance_mm % 10U));
+
+	      serial_print(message);
+	  }
+
+	  LL_mDelay(100U);
   }
   /* USER CODE END 3 */
 }

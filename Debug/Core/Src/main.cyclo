@@ -32,6 +32,6 @@
 ../Core/Src/main.c:74:13:serial_print	4
 ../Core/Src/main.c:91:12:wait_echo	3
 ../Core/Src/main.c:105:17:read_front_sensor	4
-../Core/Src/main.c:136:5:main	1
-../Core/Src/main.c:208:6:SystemClock_Config	4
-../Core/Src/main.c:245:6:Error_Handler	1
+../Core/Src/main.c:136:5:main	2
+../Core/Src/main.c:227:6:SystemClock_Config	4
+../Core/Src/main.c:264:6:Error_Handler	1
